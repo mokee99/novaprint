@@ -70,7 +70,7 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     function minimumLoadingTime() {
-        const duration = prefersReducedMotion ? 0 : 1800;
+        const duration = prefersReducedMotion ? 0 : 1000;
 
         return new Promise((resolve) => {
             window.setTimeout(resolve, duration);
