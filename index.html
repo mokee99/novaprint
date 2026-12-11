@@ -51,20 +51,20 @@
         <div class="navbar">
             <div class="container-lg navbar-container">
                 <a href="#hero" class="navbar-logo">
-                    <img src="./assets/images/logo.svg" alt="Novaprint logo">
+                    <img src="./assets/images/logo.svg" alt="NovexPrint logo" width="760" height="80">
                 </a>
                 <div class="buttons-wrapper">
                     <a href="#contact" class="cta-button">GET A QUOTE</a>
-                    <button class="menu-button" type="button">
+                    <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-menu">
                         <span>MENU</span>
-                        <img class="hamburger-icon" src="./assets/icons/menu.svg" alt="">
-                        <img class="close-icon" src="./assets/icons/close-x.svg" alt="">
+                        <img class="hamburger-icon" src="./assets/icons/menu.svg" alt="" width="96" height="96">
+                        <img class="close-icon" src="./assets/icons/close-x.svg" alt="" width="48" height="48">
                     </button>
                 </div>
             </div>
         </div>
-        
-        <div class="nav-menu">
+
+        <nav class="nav-menu" id="nav-menu" aria-label="Main navigation" inert>
             <div class="menu-container">
                 <ul class="nav-links-wrapper">
                     <li class="nav-link"><a href="#about">ABOUT US</a></li>
@@ -77,7 +77,7 @@
                     <span class="menu-info">+381 64 59 78 921</span>
                 </div>
             </div>
-        </div>
+        </nav>
     </header>
 
     <section id="hero" class="section-hero">
@@ -241,12 +241,15 @@
                                 <h3 class="process-small-heading">UPLOAD YOUR DESIGN</h3>
                                 <p class="process-small-paragraph">Share your concept, design, or inspiration with us. We’ll help refine it for the best results.</p>
                                 <div class="number-step-wrapper">
-                                    <img class="number-step"   src="./assets/icons/step-01.svg" alt="number-01">
+                                    <img class="number-step" src="./assets/icons/step-01.svg" alt="number-01" width="240" height="268" loading="lazy">
                                 </div>
                             </div>
                             <div class="process-image-wrapper">
                                 <div class="process-image">
-                                    <img class="process-img" src="./assets/images/process-upload.webp" alt="Upload design process illustration">
+                                    <picture>
+                                        <source media="(max-width: 992px)" srcset="./assets/images/process-upload-tablet.webp" width="800" height="356">
+                                        <img class="process-img" src="./assets/images/process-upload.webp" alt="Upload design process illustration" width="1336" height="594" loading="lazy">
+                                    </picture>
                                 </div>
                             </div>
                         </div>
@@ -259,12 +262,15 @@
                                 <h3 class="process-small-heading">RECEIVE YOUR QUOTE</h3>
                                 <p class="process-small-paragraph">Get an instant estimate based on your design and requirements, with clear pricing and timelines.</p>
                                 <div class="number-step-wrapper">
-                                    <img class="number-step"   src="./assets/icons/step-02.svg" alt="number-02">
+                                    <img class="number-step" src="./assets/icons/step-02.svg" alt="number-02" width="240" height="268" loading="lazy">
                                 </div>
                             </div>
                             <div class="process-image-wrapper">
                                 <div class="process-image">
-                                    <img class="process-img" src="./assets/images/process-quote.webp" alt="Reciving quote process illustration">
+                                    <picture>
+                                        <source media="(max-width: 992px)" srcset="./assets/images/process-quote-tablet.webp" width="800" height="379">
+                                        <img class="process-img" src="./assets/images/process-quote.webp" alt="Receiving quote process illustration" width="1384" height="656" loading="lazy">
+                                    </picture>
                                 </div>
                             </div>
                         </div>
@@ -277,12 +283,15 @@
                                 <h3 class="process-small-heading">WE PRINT WITH PRECISION</h3>
                                 <p class="process-small-paragraph">Using advanced 3D printing technology, we bring your design to life with top-quality craftsmanship.</p>
                                 <div class="number-step-wrapper">
-                                    <img class="number-step"   src="./assets/icons/step-03.svg" alt="number-03">
+                                    <img class="number-step" src="./assets/icons/step-03.svg" alt="number-03" width="240" height="268" loading="lazy">
                                 </div>
                             </div>
                             <div class="process-image-wrapper">
                                 <div class="process-image">
-                                    <img class="process-img" src="./assets/images/process-printer.webp" alt="Printing process illustration">
+                                    <picture>
+                                        <source media="(max-width: 992px)" srcset="./assets/images/process-printer-tablet.webp" width="800" height="533">
+                                        <img class="process-img" src="./assets/images/process-printer.webp" alt="Printing process illustration" width="1200" height="800" loading="lazy">
+                                    </picture>
                                 </div>
                             </div>
                         </div>
@@ -295,12 +304,15 @@
                                 <h3 class="process-small-heading">QUALITY CHECK</h3>
                                 <p class="process-small-paragraph">Each print undergoes inspection to ensure it meets our high standards.</p>
                                 <div class="number-step-wrapper">
-                                    <img class="number-step"   src="./assets/icons/step-04.svg" alt="number-04">
+                                    <img class="number-step" src="./assets/icons/step-04.svg" alt="number-04" width="240" height="268" loading="lazy">
                                 </div>
                             </div>
                             <div class="process-image-wrapper">
                                 <div class="process-image">
-                                    <img class="process-img is-quality" src="./assets/images/process-quality.webp" alt="Quality check process illustration">
+                                    <picture>
+                                        <source media="(max-width: 992px)" srcset="./assets/images/process-printer-tablet.webp" width="800" height="533">
+                                        <img class="process-img" src="./assets/images/process-printer.webp" alt="Printing process illustration" width="1200" height="800" loading="lazy">
+                                    </picture>
                                 </div>
                             </div>
                         </div>
@@ -313,12 +325,15 @@
                                 <h3 class="process-small-heading">SECURE DELIVERY</h3>
                                 <p class="process-small-paragraph">Once approved, we carefully package and ship your order straight to your doorstep.</p>
                                 <div class="number-step-wrapper">
-                                    <img class="number-step"   src="./assets/icons/step-05.svg" alt="number-05">
+                                    <img class="number-step" src="./assets/icons/step-05.svg" alt="number-05" width="240" height="268" loading="lazy">
                                 </div>
                             </div>
                             <div class="process-image-wrapper">
                                 <div class="process-image">
-                                    <img class="process-img" src="./assets/images/process-delivery.webp" alt="Delivery process illustration">
+                                    <picture>
+                                        <source media="(max-width: 992px)" srcset="./assets/images/process-delivery-tablet.webp" width="800" height="429">
+                                        <img class="process-img" src="./assets/images/process-delivery.webp" alt="Delivery process illustration" width="1254" height="672" loading="lazy">
+                                    </picture>
                                 </div>
                             </div>
                         </div>
@@ -340,7 +355,7 @@
                 <div class="about-stats-wrapper">
                     <div class="about-stat">
                         <div class="about-icon-wrapper">
-                            <img src="./assets/icons/icon-layers.svg" alt="Layers icon">
+                            <img src="./assets/icons/icon-layers.svg" alt="Layers icon" width="128" height="128" loading="lazy">
                         </div>
                         <div class="first-wrapper">
                             <span class="about-stat-value">100+</span>
@@ -354,7 +369,7 @@
 
                     <div class="about-stat">
                         <div class="about-icon-wrapper">
-                            <img src="./assets/icons/icon-precision.svg" alt="Precision icon">
+                            <img src="./assets/icons/icon-precision.svg" alt="Precision icon" width="128" height="128" loading="lazy">
                         </div>
                         <div class="first-wrapper">
                             <span class="about-stat-value">100%</span>
@@ -367,7 +382,7 @@
 
                     <div class="about-stat">
                         <div class="about-icon-wrapper">
-                            <img src="./assets/icons/icon-projects.svg" alt="Projects icon">
+                            <img src="./assets/icons/icon-projects.svg" alt="Projects icon" width="128" height="128" loading="lazy">
                         </div>
                         <div class="first-wrapper">
                             <span class="about-stat-value">CUSTOM</span>
@@ -381,8 +396,9 @@
 
         <div class="about-image-wrapper">
             <picture>
-                <source media="(max-width: 991px)" srcset="./assets/images/about-printer-tablet.webp">
-                <img class="about-img" src="./assets/images/about-model.webp" alt="Printer model">
+                <source media="(max-width: 767px)" srcset="./assets/images/about-printer-mobile.webp" width="800" height="533">
+                <source media="(max-width: 992px)" srcset="./assets/images/about-printer-tablet.webp" width="1256" height="837">
+                <img class="about-img" src="./assets/images/about-model.webp" alt="Printer model" width="982" height="1360" loading="lazy">
             </picture>
         </div>
     </section>
@@ -398,17 +414,19 @@
 
                 <div class="faq-items-wrapper">
                     <div class="faq-item">
-                        <button class="faq-question">
-                                <div class="faq-question-content">
+                        <h3>
+                            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-01">
+                                <span class="faq-question-content">
                                     <span class="faq-number">01</span>
-                                    <h3 class="faq-question-heading">WHAT SERVICES DO YOU OFFER?</h3>
-                                </div>
-                                <div class="faq-icon">
-                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="">
-                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="">
-                                </div>
-                        </button>
-                        <div class="faq-answer">
+                                    <span class="faq-question-heading">WHAT SERVICES DO YOU OFFER?</span>
+                                </span>
+                                <span class="faq-icon">
+                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="" width="72" height="72">
+                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="" width="72" height="72">
+                                </span>
+                            </button>
+                        </h3>
+                        <div class="faq-answer" id="faq-answer-01" inert>
                             <div class="faq-answer-inner">
                                 <p class="faq-answer-text">We offer custom 3D printing, prototyping, model preparation, and small-batch production tailored to your project requirements.</p>
                             </div>
@@ -416,85 +434,99 @@
                     </div>
 
                     <div class="faq-item">
-                        <button class="faq-question">
-                                <div class="faq-question-content">
+                        <h3>
+                            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-02">
+                                <span class="faq-question-content">
                                     <span class="faq-number">02</span>
-                                    <h3 class="faq-question-heading">CAN I REQUEST REVISIONS ON MY 3D MODEL OR DESIGN?</h3>
-                                </div>
-                                <div class="faq-icon">
-                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="">
-                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="">
-                                </div>
-                        </button>
-                        <div class="faq-answer">
+                                    <span class="faq-question-heading">CAN I REQUEST REVISIONS ON MY 3D MODEL OR DESIGN?</span>
+                                </span>
+                                <span class="faq-icon">
+                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="" width="72" height="72">
+                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="" width="72" height="72">
+                                </span>
+                            </button>
+                        </h3>
+                        <div class="faq-answer" id="faq-answer-02" inert>
                             <div class="faq-answer-inner">
                                 <p class="faq-answer-text">Yes. We can make revisions and adjustments based on your feedback to ensure the final model meets your requirements before production begins.</p>
                             </div>
                         </div>
                     </div>
+
                     <div class="faq-item">
-                        <button class="faq-question">
-                                <div class="faq-question-content">
+                        <h3>
+                            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-03">
+                                <span class="faq-question-content">
                                     <span class="faq-number">03</span>
-                                    <h3 class="faq-question-heading">WHAT INDUSTRIES DO YOU SERVE?</h3>
-                                </div>
-                                <div class="faq-icon">
-                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="">
-                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="">
-                                </div>
-                        </button>
-                        <div class="faq-answer">
+                                    <span class="faq-question-heading">WHAT INDUSTRIES DO YOU SERVE?</span>
+                                </span>
+                                <span class="faq-icon">
+                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="" width="72" height="72">
+                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="" width="72" height="72">
+                                </span>
+                            </button>
+                        </h3>
+                        <div class="faq-answer" id="faq-answer-03" inert>
                             <div class="faq-answer-inner">
                                 <p class="faq-answer-text">We work with clients across product design, architecture, engineering, gaming, collectibles, and creative industries, as well as individuals with custom projects.</p>
                             </div>
                         </div>
                     </div>
+
                     <div class="faq-item">
-                        <button class="faq-question">
-                                <div class="faq-question-content">
+                        <h3>
+                            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-04">
+                                <span class="faq-question-content">
                                     <span class="faq-number">04</span>
-                                    <h3 class="faq-question-heading">HOW MUCH DO YOU SERVICES COST?</h3>
-                                </div>
-                                <div class="faq-icon">
-                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="">
-                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="">
-                                </div>
-                        </button>
-                        <div class="faq-answer">
+                                    <span class="faq-question-heading">HOW MUCH DO YOUR SERVICES COST?</span>
+                                </span>
+                                <span class="faq-icon">
+                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="" width="72" height="72">
+                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="" width="72" height="72">
+                                </span>
+                            </button>
+                        </h3>
+                        <div class="faq-answer" id="faq-answer-04" inert>
                             <div class="faq-answer-inner">
                                 <p class="faq-answer-text">Pricing depends on the model size, material, complexity, print time, and finishing requirements. Send us your project details and we’ll provide a custom quote.</p>
                             </div>
                         </div>
                     </div>
+
                     <div class="faq-item">
-                        <button class="faq-question">
-                                <div class="faq-question-content">
+                        <h3>
+                            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-05">
+                                <span class="faq-question-content">
                                     <span class="faq-number">05</span>
-                                    <h3 class="faq-question-heading">HOW LONG DOES IT TAKE TO COMPLETE A PROJECT?</h3>
-                                </div>
-                                <div class="faq-icon">
-                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="">
-                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="">
-                                </div>
-                        </button>
-                        <div class="faq-answer">
+                                    <span class="faq-question-heading">HOW LONG DOES IT TAKE TO COMPLETE A PROJECT?</span>
+                                </span>
+                                <span class="faq-icon">
+                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="" width="72" height="72">
+                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="" width="72" height="72">
+                                </span>
+                            </button>
+                        </h3>
+                        <div class="faq-answer" id="faq-answer-05" inert>
                             <div class="faq-answer-inner">
                                 <p class="faq-answer-text">Turnaround time depends on the complexity and scale of the project. Most projects are completed within a few days, while larger or more detailed orders may take longer.</p>
                             </div>
                         </div>
                     </div>
+
                     <div class="faq-item">
-                        <button class="faq-question">
-                                <div class="faq-question-content">
+                        <h3>
+                            <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-06">
+                                <span class="faq-question-content">
                                     <span class="faq-number">06</span>
-                                    <h3 class="faq-question-heading">HOW CAN I GET STARTED WITH YOUR SERVICES?</h3>
-                                </div>
-                                <div class="faq-icon">
-                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="">
-                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="">
-                                </div>
-                        </button>
-                        <div class="faq-answer">
+                                    <span class="faq-question-heading">HOW CAN I GET STARTED WITH YOUR SERVICES?</span>
+                                </span>
+                                <span class="faq-icon">
+                                    <img class="faq-plus-icon" src="./assets/icons/plus.svg" alt="" width="72" height="72">
+                                    <img class="faq-minus-icon" src="./assets/icons/minus.svg" alt="" width="72" height="72">
+                                </span>
+                            </button>
+                        </h3>
+                        <div class="faq-answer" id="faq-answer-06" inert>
                             <div class="faq-answer-inner">
                                 <p class="faq-answer-text">Simply send us your 3D model, concept, or idea along with your project requirements. We’ll review the details, discuss the best approach, and provide a quote before production begins.</p>
                             </div>
@@ -517,7 +549,7 @@
                     <div class="contact-info-main">
                         <div class="contant-info">
                             <div class="contact-icons">
-                                <img class="info-icon" src="./assets/icons/location.svg" alt="Location icon">
+                                <img class="info-icon" src="./assets/icons/location.svg" alt="Location icon" width="72" height="72" loading="lazy">
                             </div>
                             <div class="contact-info-content">
                                 <span class="info-header">VISIT US</span>
@@ -527,7 +559,7 @@
 
                         <div class="contant-info">
                             <div class="contact-icons">
-                                <img class="info-icon" src="./assets/icons/email.svg" alt="Email icon">
+                                <img class="info-icon" src="./assets/icons/email.svg" alt="Email icon" width="72" height="72" loading="lazy">
                             </div>
                             <div class="contact-info-content">
                                 <span class="info-header">CHAT TO US</span>
@@ -537,7 +569,7 @@
 
                         <div class="contant-info">
                             <div class="contact-icons">
-                                <img class="info-icon" src="./assets/icons/phone.svg" alt="Phone icon">
+                                <img class="info-icon" src="./assets/icons/phone.svg" alt="Phone icon" width="72" height="72" loading="lazy">
                             </div>
                             <div class="contact-info-content">
                                 <span class="info-header">CALL US</span>
@@ -547,14 +579,14 @@
 
                         <div class="contant-info">
                             <div class="contact-icons">
-                                <img class="info-icon" src="./assets/icons/share.svg" alt="Share icon">
+                                <img class="info-icon" src="./assets/icons/share.svg" alt="Share icon" width="72" height="72" loading="lazy">
                             </div>
                             <div class="contact-info-content">
                                 <span class="info-header">SOCIAL MEDIA</span>
                                 <div class="social-media-wrapper">
-                                    <img class="sm-icon" src="./assets/icons/facebook.svg" alt="Facebook icon">
-                                    <img class="sm-icon" src="./assets/icons/instagram.svg" alt="Instagram icon">
-                                    <img class="sm-icon" src="./assets/icons/twitter-x.svg" alt="Twitter icon">
+                                    <img class="sm-icon" src="./assets/icons/facebook.svg" alt="Facebook icon" width="48" height="48" loading="lazy">
+                                    <img class="sm-icon" src="./assets/icons/instagram.svg" alt="Instagram icon" width="48" height="48" loading="lazy">
+                                    <img class="sm-icon" src="./assets/icons/twitter-x.svg" alt="Twitter icon" width="48" height="48" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -602,7 +634,7 @@
                     </div>
 
                     <div class="form-success" aria-live="polite">
-                        <img class="form-success-icon" src="./assets/icons/check.svg" alt="">
+                        <img class="form-success-icon" src="./assets/icons/check.svg" alt="" width="96" height="96" loading="lazy">
                         <span class="form-success-title">MESSAGE SENT</span>
                         <p class="form-success-text">Thanks for reaching out. We’ll get back to you as soon as possible.</p>
                     </div>
@@ -611,16 +643,20 @@
             </div>
         </div>
         <div class="cta-bg-img">
-            <img class="cta-img" src="./assets/images/contact-printer.webp" alt="Printer model">
+            <picture>
+                <source media="(max-width: 767px)" srcset="./assets/images/contact-printer-mobile.webp" width="800" height="663">
+                <source media="(max-width: 992px)" srcset="./assets/images/contact-printer-tablet.webp" width="1000" height="829">
+                <img class="cta-img" src="./assets/images/contact-printer.webp" alt="Printer model" width="1600" height="1327" loading="lazy">
+            </picture>
         </div>
     </section>
 
-    <section class="footer">
+    <footer class="footer">
         <div class="container-md">
             <div class="footer-main-wrapper">
                 <div class="footer-content">
                     <a href="#hero" class="footer-logo">
-                        <img src="./assets/images/logo.svg" alt="Novaprint logo">
+                        <img src="./assets/images/logo.svg" alt="NovexPrint logo" width="760" height="80" loading="lazy">
                     </a>
                     <div class="footer-links-wrapper">
                         <a class="footer-link" href="#about">ABOUT US</a>
@@ -635,6 +671,6 @@
             </div>
         </div>
         <div class="footer-line"></div>
-    </section>
+    </footer>
 </body>
 </html>

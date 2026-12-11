@@ -177,16 +177,18 @@ document.addEventListener("DOMContentLoaded", () => {
    NAVIGATION MENU
 ========================= */
 
-
 const header = document.querySelector(".header");
 const menuButton = document.querySelector(".menu-button");
 const navbarLogo = document.querySelector(".navbar-logo");
+const navMenu = document.querySelector(".nav-menu");
 const navLinks = document.querySelectorAll(".nav-link a");
 const ctaButton = document.querySelector(".cta-button");
 
 function closeMenu() {
     header.classList.remove("is-open");
     document.body.classList.remove("no-scroll");
+    menuButton.setAttribute("aria-expanded", "false");
+    navMenu.inert = true;
 }
 
 function navigateToSection(link, event) {
@@ -204,6 +206,10 @@ function navigateToSection(link, event) {
 
     event.preventDefault();
 
+    if (navMenu.contains(document.activeElement)) {
+        menuButton.focus({ preventScroll: true });
+    }
+
     closeMenu();
 
     window.requestAnimationFrame(() => {
@@ -218,11 +224,20 @@ function navigateToSection(link, event) {
     });
 }
 
-if (header && menuButton) {
+if (header && menuButton && navMenu) {
     menuButton.addEventListener("click", () => {
         const menuIsOpen = header.classList.toggle("is-open");
 
         document.body.classList.toggle("no-scroll", menuIsOpen);
+        menuButton.setAttribute("aria-expanded", String(menuIsOpen));
+        navMenu.inert = !menuIsOpen;
+    });
+
+    document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && header.classList.contains("is-open")) {
+            menuButton.focus({ preventScroll: true });
+            closeMenu();
+        }
     });
 }
 
@@ -330,16 +345,21 @@ const faqItems = document.querySelectorAll(".faq-item");
 
 faqItems.forEach((item) => {
     const question = item.querySelector(".faq-question");
+    const answer = item.querySelector(".faq-answer");
 
     question.addEventListener("click", () => {
         const isOpen = item.classList.contains("is-open");
 
         faqItems.forEach((faqItem) => {
             faqItem.classList.remove("is-open");
+            faqItem.querySelector(".faq-question").setAttribute("aria-expanded", "false");
+            faqItem.querySelector(".faq-answer").inert = true;
         });
 
         if (!isOpen) {
             item.classList.add("is-open");
+            question.setAttribute("aria-expanded", "true");
+            answer.inert = false;
         }
     });
 });

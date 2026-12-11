@@ -110,6 +110,7 @@
 .navbar-logo img {
     display: block;
     width: 100%;
+    height: auto;
 }
 
 .buttons-wrapper {
@@ -163,11 +164,13 @@
 
 .hamburger-icon {
     width: 24px;
+    height: auto;
 }
 
 .close-icon {
     display: none;
     width: 24px;
+    height: auto;
 }
 
 .header.is-open .nav-menu {
@@ -1080,6 +1083,8 @@ body.intro-reveal .buttons-wrapper {
 }
 
 .number-step {
+    width: 100%;
+    height: auto;
     opacity: 0.1;
 }
 
@@ -1094,6 +1099,8 @@ body.intro-reveal .buttons-wrapper {
 }
 
 .process-img {
+    max-width: 100%;
+    height: auto;
     opacity: 0.5;
 }
 
@@ -1308,6 +1315,11 @@ body.intro-reveal .buttons-wrapper {
     width: 100%;
 }
 
+.about-icon-wrapper img {
+    width: 100%;
+    height: auto;
+}
+
 .first-wrapper {
     display: flex;
     flex-direction: column;
@@ -1351,6 +1363,8 @@ body.intro-reveal .buttons-wrapper {
 }
 
 .about-img {
+    width: 100%;
+    height: auto;
     opacity: 0.2;
 }
 
@@ -1482,8 +1496,6 @@ body.intro-reveal .buttons-wrapper {
 
     .about-img {
         display: block;
-        width: 100%;
-        height: auto;
         opacity: 0.4;
     }
 
@@ -1607,6 +1619,10 @@ body.intro-reveal .buttons-wrapper {
     border-radius: 8px;
 }
 
+.faq-item h3 {
+    font-weight: inherit;
+}
+
 .faq-question {
     width: 100%;
     display: flex;
@@ -1637,6 +1653,11 @@ body.intro-reveal .buttons-wrapper {
 .faq-icon {
     max-width: 36px;
     width: 100%;
+}
+
+.faq-icon img {
+    width: 100%;
+    height: auto;
 }
 
 .faq-minus-icon {
@@ -1819,6 +1840,7 @@ body.intro-reveal .buttons-wrapper {
 .info-icon {
     max-width: 36px;
     width: 100%;
+    height: auto;
 }
 
 .info-header {
@@ -1848,6 +1870,7 @@ body.intro-reveal .buttons-wrapper {
 .sm-icon {
     max-width: 16px;
     width: 100%;
+    height: auto;
 }
 
 .contact-form {
@@ -2136,6 +2159,8 @@ body.intro-reveal .buttons-wrapper {
 }
 
 .cta-img {
+    width: 100%;
+    height: auto;
     opacity: 0.12;
 }
 
@@ -2285,6 +2310,11 @@ body.intro-reveal .buttons-wrapper {
 .footer-logo {
     max-width: 256px;
     width: 100%;
+}
+
+.footer-logo img {
+    width: 100%;
+    height: auto;
 }
 
 .footer-links-wrapper {
