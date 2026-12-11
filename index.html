@@ -90,7 +90,17 @@
                 </div>
 
                 <div class="hero-image">
-                    <img src="./assets/images/hero-model.webp" alt="3D printed sculpture" fetchpriority="high">
+                    <img src="./assets/images/hero-model.webp"
+                        srcset="./assets/images/hero-model-mobile.webp 600w,
+                                ./assets/images/hero-model-tablet.webp 900w,
+                                ./assets/images/hero-model.webp 1534w"
+                        sizes="(max-width: 479px) 300px,
+                            (max-width: 767px) 400px,
+                            (max-width: 992px) 450px,
+                            (max-width: 1280px) 520px,
+                            (max-width: 1600px) 600px,
+                            700px"
+                        alt="3D printed sculpture" width="1534" height="2301" loading="eager" fetchpriority="high">
                 </div>
                 
                 <p class="hero-paragraph">NovexPrint delivers precision 3D printing for custom products, detailed miniatures, functional prototypes, and creative concepts — crafted with accuracy, quality, and attention to every detail.</p>
